@@ -1,0 +1,10 @@
+apkFileName: SopheapApp.apk
+version: 2.9.3
+sdkInfo:
+  minSdkVersion: '21'
+  targetSdkVersion: '30'
+packageInfo:
+  forcedPackageId: '127'
+versionInfo:
+  versionCode: '1'
+  versionName: '1.0'
